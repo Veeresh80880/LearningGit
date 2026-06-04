@@ -1,4 +1,4 @@
 #adding function 
-a = b+c;
-a = b+c+d;
+a = b+c; this is the first version 
+b = b+c+d this is the my secand version 
 
